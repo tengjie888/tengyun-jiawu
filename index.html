@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#25afe8" />
+    <title>腾云驾雾</title>
+  </head>
+  <body>
+    <main id="game-shell">
+      <canvas id="game-canvas" aria-label="腾云驾雾跑酷游戏"></canvas>
+      <section id="hud" aria-live="polite">
+        <div class="fuel-chip"><span class="burger-icon">⚡</span><span id="fuel-value">0</span></div>
+        <div class="progress-track"><span id="progress-fill"></span></div>
+      </section>
+      <div id="multiplier" aria-hidden="true">x1</div>
+      <section id="overlay" class="visible">
+        <div class="logo"><span>腾</span><span>云</span><span>驾</span><span>雾</span></div>
+        <p id="overlay-copy"></p>
+        <button id="action-button" type="button">开始跑酷</button>
+      </section>
+      <button id="sound-button" type="button" aria-label="切换声音">♫</button>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

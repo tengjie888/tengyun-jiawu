@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.codex_video_frames/
+Video Project 44.mp4
+*.log
+.DS_Store
+Thumbs.db
